@@ -1,0 +1,55 @@
+{
+  "matched": true,
+  "expected": {
+    "Log": {
+      "MAE": 1.1916296928532117,
+      "RMSE": 1.6597848361720549,
+      "R²": 0.6673496825485938
+    },
+    "USD": {
+      "MAE": 35616837.09473843,
+      "RMSE": 96046915.58781734,
+      "R²": 0.6716717036854478
+    }
+  },
+  "actual": {
+    "Log": {
+      "MAE": 1.1916296928532117,
+      "RMSE": 1.6597848361720549,
+      "R²": 0.6673496825485938
+    },
+    "USD": {
+      "MAE": 35616837.09473843,
+      "RMSE": 96046915.58781734,
+      "R²": 0.6716717036854478
+    }
+  },
+  "model": "GradientBoosting",
+  "parameters": {
+    "model__subsample": 0.8,
+    "model__n_estimators": 120,
+    "model__min_samples_leaf": 30,
+    "model__max_depth": 4,
+    "model__learning_rate": 0.1
+  },
+  "enriched": [
+    "log_budget",
+    "runtime",
+    "release_year",
+    "release_month",
+    "genres",
+    "original_language",
+    "is_franchise",
+    "production_company_count",
+    "production_country_count",
+    "spoken_language_count",
+    "cast_count",
+    "crew_count",
+    "is_us_production"
+  ],
+  "train_rows": 6967,
+  "test_rows": 1742,
+  "q80_absolute_log_oof_residual": 1.9007377649537243,
+  "notebook_sha256": "d983307661028a3f02d769ae44454aac8ad7bebe7460b3aeb2296424da1000da",
+  "csv_sha256": "827e614d7693c9037b4d887f12904c7af73a23323fc70defe02bbf356d739a19"
+}

@@ -1,0 +1,741 @@
+{
+  "metrics": {
+    "Log": {
+      "MAE": 1.1916296928532117,
+      "RMSE": 1.6597848361720549,
+      "R²": 0.6673496825485938
+    },
+    "USD": {
+      "MAE": 35616837.09473843,
+      "RMSE": 96046915.58781734,
+      "R²": 0.6716717036854478
+    }
+  },
+  "model": "GradientBoosting",
+  "train_rows": 6967,
+  "test_rows": 1742,
+  "enriched": [
+    "log_budget",
+    "runtime",
+    "release_year",
+    "release_month",
+    "genres",
+    "original_language",
+    "is_franchise",
+    "production_company_count",
+    "production_country_count",
+    "spoken_language_count",
+    "cast_count",
+    "crew_count",
+    "is_us_production"
+  ],
+  "parameters": {
+    "model__subsample": 0.8,
+    "model__n_estimators": 120,
+    "model__min_samples_leaf": 30,
+    "model__max_depth": 4,
+    "model__learning_rate": 0.1
+  },
+  "q80": 1.9007377649537243,
+  "films": [
+    {
+      "id": 936512,
+      "original_title": "My Film with Andrei, Or: How I Learned to Stop Worrying and Document a Sex Party.",
+      "release_date": "2021-11-28",
+      "budget": 1000.0,
+      "runtime": 124.0,
+      "genres": "Documentary",
+      "original_language": "en",
+      "is_franchise": false,
+      "prediction_log": 7.581752377819187,
+      "prediction_usd": 1961.064232406795,
+      "actual_usd": 2000.0,
+      "lower80_usd": 292.24681102091273,
+      "upper80_usd": 13126.83603234317,
+      "factor": 1.0198544070866151,
+      "abs_log_error": 0.01964995676454606,
+      "category": "good",
+      "selection_reason": "İyi tahminler arasında en küçük bütçe (en fazla 1 milyon USD).",
+      "features": {
+        "log_budget": 6.90875477931522,
+        "runtime": 124.0,
+        "release_year": 2021,
+        "release_month": 11,
+        "genres": "Documentary",
+        "original_language": "en",
+        "is_franchise": 0,
+        "production_company_count": 0,
+        "production_country_count": 0,
+        "spoken_language_count": 0,
+        "cast_count": 4,
+        "crew_count": 6,
+        "is_us_production": 0
+      }
+    },
+    {
+      "id": 255347,
+      "original_title": "Márió, a varázsló",
+      "release_date": "2008-11-28",
+      "budget": 1332600.0,
+      "runtime": 91.0,
+      "genres": "Comedy|Drama|Romance",
+      "original_language": "it",
+      "is_franchise": false,
+      "prediction_log": 12.377764321365772,
+      "prediction_usd": 237461.33997703576,
+      "actual_usd": 238776.0,
+      "lower80_usd": 35489.720836601075,
+      "upper80_usd": 1588818.882441407,
+      "factor": 1.0055363118185527,
+      "abs_log_error": 0.0055210195883610425,
+      "category": "good",
+      "selection_reason": "İngilizce dışı filmler arasında en düşük mutlak log hata.",
+      "features": {
+        "log_budget": 14.10264322952302,
+        "runtime": 91.0,
+        "release_year": 2008,
+        "release_month": 11,
+        "genres": "Comedy|Drama|Romance",
+        "original_language": "it",
+        "is_franchise": 0,
+        "production_company_count": 3,
+        "production_country_count": 2,
+        "spoken_language_count": 2,
+        "cast_count": 7,
+        "crew_count": 103,
+        "is_us_production": 0
+      }
+    },
+    {
+      "id": 1726,
+      "original_title": "Iron Man",
+      "release_date": "2008-04-30",
+      "budget": 140000000.0,
+      "runtime": 126.0,
+      "genres": "Action|Adventure|Science Fiction",
+      "original_language": "en",
+      "is_franchise": true,
+      "prediction_log": 20.197983909880477,
+      "prediction_usd": 591388611.4056518,
+      "actual_usd": 585174222.0,
+      "lower80_usd": 88387943.59308212,
+      "upper80_usd": 3956880006.7115445,
+      "factor": 0.9894918683150137,
+      "abs_log_error": 0.010563731929035924,
+      "category": "good",
+      "selection_reason": "En az 100 milyon USD bütçeli büyük stüdyo filmi; en düşük log hata.",
+      "features": {
+        "log_budget": 18.757152987716434,
+        "runtime": 126.0,
+        "release_year": 2008,
+        "release_month": 4,
+        "genres": "Action|Adventure|Science Fiction",
+        "original_language": "en",
+        "is_franchise": 1,
+        "production_company_count": 3,
+        "production_country_count": 1,
+        "spoken_language_count": 4,
+        "cast_count": 65,
+        "crew_count": 200,
+        "is_us_production": 1
+      }
+    },
+    {
+      "id": 569106,
+      "original_title": "മാമാങ്കം",
+      "release_date": "2019-12-12",
+      "budget": 5831703.0,
+      "runtime": 157.0,
+      "genres": "Action|Adventure|History|Thriller|War",
+      "original_language": "ml",
+      "is_franchise": false,
+      "prediction_log": 16.005621948049516,
+      "prediction_usd": 8936207.464284256,
+      "actual_usd": 11663406.0,
+      "lower80_usd": 1335589.645549332,
+      "upper80_usd": 59790640.678461805,
+      "factor": 1.3051852306043321,
+      "abs_log_error": 0.266344943696609,
+      "category": "good",
+      "selection_reason": "Yeni dil/tür kapsaması, ardından hasılat çeşitliliği; eşitlikte düşük hata ve id.",
+      "features": {
+        "log_budget": 15.578819796924417,
+        "runtime": 157.0,
+        "release_year": 2019,
+        "release_month": 12,
+        "genres": "Action|Adventure|History|Thriller|War",
+        "original_language": "ml",
+        "is_franchise": 0,
+        "production_company_count": 1,
+        "production_country_count": 1,
+        "spoken_language_count": 1,
+        "cast_count": 29,
+        "crew_count": 29,
+        "is_us_production": 0
+      }
+    },
+    {
+      "id": 46025,
+      "original_title": "Maléfique",
+      "release_date": "2003-05-07",
+      "budget": 1500000.0,
+      "runtime": 90.0,
+      "genres": "Fantasy|Horror|Mystery",
+      "original_language": "fr",
+      "is_franchise": false,
+      "prediction_log": 13.149790469443547,
+      "prediction_usd": 513902.338543296,
+      "actual_usd": 398016.0,
+      "lower80_usd": 76806.12624579218,
+      "upper80_usd": 3438438.2995098396,
+      "factor": 0.7744973512442334,
+      "abs_log_error": 0.2555404725213304,
+      "category": "good",
+      "selection_reason": "Yeni dil/tür kapsaması, ardından hasılat çeşitliliği; eşitlikte düşük hata ve id.",
+      "features": {
+        "log_budget": 14.220976332738882,
+        "runtime": 90.0,
+        "release_year": 2003,
+        "release_month": 5,
+        "genres": "Fantasy|Horror|Mystery",
+        "original_language": "fr",
+        "is_franchise": 0,
+        "production_company_count": 2,
+        "production_country_count": 1,
+        "spoken_language_count": 1,
+        "cast_count": 20,
+        "crew_count": 9,
+        "is_us_production": 0
+      }
+    },
+    {
+      "id": 1740045,
+      "original_title": "Diskóeyjan",
+      "release_date": "2024-05-16",
+      "budget": 16000.0,
+      "runtime": 74.0,
+      "genres": "Comedy|Family|Music",
+      "original_language": "is",
+      "is_franchise": false,
+      "prediction_log": 10.24906929390845,
+      "prediction_usd": 28255.231431850367,
+      "actual_usd": 25692.0,
+      "lower80_usd": 4222.128693750659,
+      "upper80_usd": 189056.60932925725,
+      "factor": 0.9092829433008645,
+      "abs_log_error": 0.09509543366640472,
+      "category": "good",
+      "selection_reason": "Yeni dil/tür kapsaması, ardından hasılat çeşitliliği; eşitlikte düşük hata ve id.",
+      "features": {
+        "log_budget": 9.680406499268875,
+        "runtime": 74.0,
+        "release_year": 2024,
+        "release_month": 5,
+        "genres": "Comedy|Family|Music",
+        "original_language": "is",
+        "is_franchise": 0,
+        "production_company_count": 1,
+        "production_country_count": 1,
+        "spoken_language_count": 1,
+        "cast_count": 7,
+        "crew_count": 17,
+        "is_us_production": 0
+      }
+    },
+    {
+      "id": 758891,
+      "original_title": "你好，李焕英",
+      "release_date": "2021-02-12",
+      "budget": 59000000.0,
+      "runtime": 128.0,
+      "genres": "Comedy|Drama|Fantasy",
+      "original_language": "zh",
+      "is_franchise": false,
+      "prediction_log": 18.26399990818527,
+      "prediction_usd": 85497688.33201687,
+      "actual_usd": 822049668.0,
+      "lower80_usd": 12778339.449902505,
+      "upper80_usd": 572050408.0317804,
+      "factor": 9.614875957905422,
+      "abs_log_error": 2.263311467583904,
+      "category": "breakout",
+      "selection_reason": "Notebook en büyük 10 USD hatası içinde en yüksek gerçek/tahmin oranı.",
+      "features": {
+        "log_budget": 17.893048018819147,
+        "runtime": 128.0,
+        "release_year": 2021,
+        "release_month": 2,
+        "genres": "Comedy|Drama|Fantasy",
+        "original_language": "zh",
+        "is_franchise": 0,
+        "production_company_count": 6,
+        "production_country_count": 1,
+        "spoken_language_count": 1,
+        "cast_count": 36,
+        "crew_count": 26,
+        "is_us_production": 0
+      }
+    },
+    {
+      "id": 475557,
+      "original_title": "Joker",
+      "release_date": "2019-10-01",
+      "budget": 55000000.0,
+      "runtime": 122.0,
+      "genres": "Crime|Drama|Thriller",
+      "original_language": "en",
+      "is_franchise": true,
+      "prediction_log": 18.720689251879186,
+      "prediction_usd": 134987028.21248108,
+      "actual_usd": 1078958629.0,
+      "lower80_usd": 20174932.72130327,
+      "upper80_usd": 903175112.6000333,
+      "factor": 7.9930541718544035,
+      "abs_log_error": 2.078572929551651,
+      "category": "breakout",
+      "selection_reason": "Notebook en büyük 10 USD hatası içinde en yüksek gerçek/tahmin oranı.",
+      "features": {
+        "log_budget": 17.822843761378564,
+        "runtime": 122.0,
+        "release_year": 2019,
+        "release_month": 10,
+        "genres": "Crime|Drama|Thriller",
+        "original_language": "en",
+        "is_franchise": 1,
+        "production_company_count": 5,
+        "production_country_count": 2,
+        "spoken_language_count": 1,
+        "cast_count": 80,
+        "crew_count": 235,
+        "is_us_production": 1
+      }
+    },
+    {
+      "id": 420817,
+      "original_title": "Aladdin",
+      "release_date": "2019-05-22",
+      "budget": 183000000.0,
+      "runtime": 127.0,
+      "genres": "Adventure|Family|Fantasy|Romance",
+      "original_language": "en",
+      "is_franchise": false,
+      "prediction_log": 19.103963824062248,
+      "prediction_usd": 198036877.04377294,
+      "actual_usd": 1054304000.0,
+      "lower80_usd": 29598256.789775252,
+      "upper80_usd": 1325030862.0960133,
+      "factor": 5.32377613572932,
+      "abs_log_error": 1.6721828474127562,
+      "category": "breakout",
+      "selection_reason": "Notebook en büyük 10 USD hatası içinde en yüksek gerçek/tahmin oranı.",
+      "features": {
+        "log_budget": 19.024996716270177,
+        "runtime": 127.0,
+        "release_year": 2019,
+        "release_month": 5,
+        "genres": "Adventure|Family|Fantasy|Romance",
+        "original_language": "en",
+        "is_franchise": 0,
+        "production_company_count": 2,
+        "production_country_count": 1,
+        "spoken_language_count": 1,
+        "cast_count": 44,
+        "crew_count": 146,
+        "is_us_production": 1
+      }
+    },
+    {
+      "id": 1062722,
+      "original_title": "Frankenstein",
+      "release_date": "2025-10-17",
+      "budget": 120000000.0,
+      "runtime": 150.0,
+      "genres": "Drama|Fantasy|Horror",
+      "original_language": "en",
+      "is_franchise": false,
+      "prediction_log": 19.145195325647446,
+      "prediction_usd": 206372907.49137262,
+      "actual_usd": 480678.0,
+      "lower80_usd": 30844145.8411919,
+      "upper80_usd": 1380805815.3667681,
+      "factor": 0.0023291720112054663,
+      "abs_log_error": 6.062240359010493,
+      "category": "flop",
+      "selection_reason": "En az 100 milyon USD bütçeli filmler arasında en düşük gerçek/tahmin oranı.",
+      "features": {
+        "log_budget": 18.603002309079653,
+        "runtime": 150.0,
+        "release_year": 2025,
+        "release_month": 10,
+        "genres": "Drama|Fantasy|Horror",
+        "original_language": "en",
+        "is_franchise": 0,
+        "production_company_count": 3,
+        "production_country_count": 2,
+        "spoken_language_count": 3,
+        "cast_count": 51,
+        "crew_count": 222,
+        "is_us_production": 1
+      }
+    }
+  ],
+  "future": [
+    {
+      "title": "Dune: Part Three",
+      "release_date": "2026-12-18",
+      "previous_title": "Dune: Part Two",
+      "previous_id": 693134,
+      "default_budget": 190000000.0,
+      "inputs": {
+        "production_company_count": 1.0,
+        "production_country_count": 1.0,
+        "spoken_language_count": 1.0,
+        "cast_count": 98.0,
+        "crew_count": 153.0,
+        "runtime": 150,
+        "original_language": "en",
+        "is_franchise": 1,
+        "is_us_production": 1,
+        "release_year": 2026,
+        "release_month": 12,
+        "genres": "Science Fiction|Adventure|Drama"
+      },
+      "default": {
+        "budget": 190000000.0,
+        "prediction_log": 20.1860223419865,
+        "prediction_usd": 584356815.858284,
+        "lower80_usd": 87336983.29017335,
+        "upper80_usd": 3909831465.978721
+      },
+      "grid": [
+        {
+          "budget": 100000000,
+          "prediction_log": 19.48795417501428,
+          "prediction_usd": 290744133.3672638,
+          "lower80_usd": 43454126.96279899,
+          "upper80_usd": 1945319250.1730385
+        },
+        {
+          "budget": 125000000,
+          "prediction_log": 20.02228495192183,
+          "prediction_usd": 496098448.51656175,
+          "lower80_usd": 74146036.56101128,
+          "upper80_usd": 3319309832.7887745
+        },
+        {
+          "budget": 150000000,
+          "prediction_log": 20.149621909557986,
+          "prediction_usd": 563468454.0901519,
+          "lower80_usd": 84215043.96994936,
+          "upper80_usd": 3770071011.786083
+        },
+        {
+          "budget": 175000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 200000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 225000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 250000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 275000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 300000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 325000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 350000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 375000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 400000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 425000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 450000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 475000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 500000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 525000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 550000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 575000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        },
+        {
+          "budget": 600000000,
+          "prediction_log": 20.1860223419865,
+          "prediction_usd": 584356815.858284,
+          "lower80_usd": 87336983.29017335,
+          "upper80_usd": 3909831465.978721
+        }
+      ]
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "release_date": "2026-12-18",
+      "previous_title": "Avengers: Endgame",
+      "previous_id": 299534,
+      "default_budget": 356000000.0,
+      "inputs": {
+        "production_company_count": 1.0,
+        "production_country_count": 1.0,
+        "spoken_language_count": 3.0,
+        "cast_count": 103.0,
+        "crew_count": 603.0,
+        "runtime": 150,
+        "original_language": "en",
+        "is_franchise": 1,
+        "is_us_production": 1,
+        "release_year": 2026,
+        "release_month": 12,
+        "genres": "Action|Adventure|Science Fiction"
+      },
+      "default": {
+        "budget": 356000000.0,
+        "prediction_log": 20.717045302766305,
+        "prediction_usd": 993798772.2876382,
+        "lower80_usd": 148531487.54643258,
+        "upper80_usd": 6649337533.103206
+      },
+      "grid": [
+        {
+          "budget": 100000000,
+          "prediction_log": 20.018977135794085,
+          "prediction_usd": 494460157.14141846,
+          "lower80_usd": 73901180.29517205,
+          "upper80_usd": 3308348305.540657
+        },
+        {
+          "budget": 125000000,
+          "prediction_log": 20.553307912701634,
+          "prediction_usd": 843700314.1775061,
+          "lower80_usd": 126098025.14853773,
+          "upper80_usd": 5645054434.603295
+        },
+        {
+          "budget": 150000000,
+          "prediction_log": 20.68064487033779,
+          "prediction_usd": 958274538.2883413,
+          "lower80_usd": 143222095.4469314,
+          "upper80_usd": 6411650962.289314
+        },
+        {
+          "budget": 175000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 200000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 225000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 250000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 275000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 300000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 325000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 350000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 375000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 400000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 425000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 450000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 475000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 500000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 525000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 550000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 575000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        },
+        {
+          "budget": 600000000,
+          "prediction_log": 20.717045302766305,
+          "prediction_usd": 993798772.2876382,
+          "lower80_usd": 148531487.54643258,
+          "upper80_usd": 6649337533.103206
+        }
+      ]
+    }
+  ],
+  "training_year_min": 2000,
+  "training_year_max": 2025,
+  "interval_method": "Eğitimde 5 kat OOF mutlak log artıklarının %80 yüzdeliği; simetrik log aralığı. Yaklaşıktır, garanti değildir."
+}

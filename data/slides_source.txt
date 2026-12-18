@@ -1,0 +1,323 @@
+
+CELL 8
+                                           Müdahale  \
+0                          Mükerrer id: ilkini koru   
+1                          revenue: sayıya dönüştür   
+2                           budget: sayıya dönüştür   
+3                          runtime: sayıya dönüştür   
+4         production_company_count: sayıya dönüştür   
+5         production_country_count: sayıya dönüştür   
+6            spoken_language_count: sayıya dönüştür   
+7                       cast_count: sayıya dönüştür   
+8                       crew_count: sayıya dönüştür   
+9                     vote_average: sayıya dönüştür   
+10                      vote_count: sayıya dönüştür   
+11                      popularity: sayıya dönüştür   
+12                status: kategori standardizasyonu   
+13     original_language: kategori standardizasyonu   
+14                genres: kategori standardizasyonu   
+15  production_countries: kategori standardizasyonu   
+16                                 Tarih ayrıştırma   
+17                                  Bool ayrıştırma   
+18                            Released dışını çıkar   
+19                                budget <= 0 → NaN   
+20                               revenue <= 0 → NaN   
+21                               runtime <= 0 → NaN   
+22                              budget < 1000 → NaN   
+23                             revenue < 1000 → NaN   
+24                               Eksik hedefi çıkar   
+25                              Eksik bütçeyi çıkar   
+26                  Runtime uç kontrolü (silinmedi)   
+
+                                           Gerekçe  Etkilenen satır  
+0                            Film başına tek kayıt                0  
+1                           Tip hatasını eksik yap                0  
+2                           Tip hatasını eksik yap                0  
+3                           Tip hatasını eksik yap                0  
+4                           Tip hatasını eksik yap                0  
+5                           Tip hatasını eksik yap                0  
+6                           Tip hatasını eksik yap                0  
+7                           Tip hatasını eksik yap                0  
+8                           Tip hatasını eksik yap                0  
+9                           Tip hatasını eksik yap                0  
+10                          Tip hatasını eksik yap                0  
+11                          Tip hatasını eksik yap                0  
+12       Boşluk/tekrar düzelt; türleri birleştirme                0  
+13       Boşluk/tekrar düzelt; türleri birleştirme                0  
+14       Boşluk/tekrar düzelt; türleri birleştirme             6032  
+15       Boşluk/tekrar düzelt; türleri birleştirme             1979  
+16                           Hatalı tarihi NaT yap                0  
+17                            Geçersiz adult eksik                0  
+18                     Tamamlanmış vizyon hasılatı                0  
+19                       Bilinmeyen/geçersiz değer             7969  
+20                       Bilinmeyen/geçersiz değer              819  
+21                       Bilinmeyen/geçersiz değer              559  
+22                    Olası ölçek hatası varsayımı              299  
+23                    Olası ölçek hatası varsayımı              577  
+24             Denetimli regresyonda hedef gerekli             1396  
+25  Önceden belirlenen örneklem yeterliliği kuralı             6975  
+26                            <40 veya >300 dakika                5  
+            id           original_title  runtime
+2279    994836     مسرحية عايلة قرقيعان    324.0
+3116   1237032                    Nunta    364.0
+5527     43434                   Carlos    339.0
+8635    255615       River of Fundament    317.0
+16392  1380405  The Chosen: Last Supper    463.0
+Kalan satır/sütun: (8709, 25) | Bilinen bütçeli: 8709
+Eğitim: 6967 Ayrılmış test: 1742
+
+<IPython.core.display.Markdown object>
+Temizlik sonrası **8,709** film kaldı. Bundan sonraki EDA ve çıkarım eğitim kümesindeki **6,967** filmle yapılır; test model seçimine kapalıdır.
+
+CELL 10
+FIGURE 1
+<IPython.core.display.Markdown object>
+Hasılat çarpıklığı ham ölçekte **6.00**, log ölçekte **-0.70**.
+FIGURE 2
+<IPython.core.display.Markdown object>
+Bütçe çarpıklığı ham ölçekte **3.84**, log ölçekte **-1.29**.
+FIGURE 3
+<IPython.core.display.Markdown object>
+Bütçe–hasılat Spearman korelasyonu **0.771**; bu ilişki bir nedensellik kanıtı değildir.
+FIGURE 4
+<IPython.core.display.Markdown object>
+Vizyon sonrası alanların hasılat korelasyonları: vote_average: **0.322**, vote_count: **0.766**, popularity: **0.750**.
+              size      median          mean
+release_year                                
+2000           169  19412993.0  6.033293e+07
+2001           192  18774480.5  6.460931e+07
+2002           223  17000000.0  6.051914e+07
+2003           222  14951293.5  5.359989e+07
+2004           223  14494036.0  6.145790e+07
+2005           239  16197824.0  6.441830e+07
+2006           292  11475894.5  5.046773e+07
+2007           315  10653221.0  5.788134e+07
+2008           312  13202145.5  6.418833e+07
+2009           299  14000000.0  7.564924e+07
+2010           332   8504068.0  5.967842e+07
+2011           338  13808022.5  6.315146e+07
+2012           295   8493728.0  6.288733e+07
+2013           315   9114264.0  6.536708e+07
+2014           303   8376879.0  7.023979e+07
+2015           309  10846026.0  8.175042e+07
+2016           345   9700000.0  8.180542e+07
+2017           332   8936241.5  8.345836e+07
+2018           284  12268511.0  9.075940e+07
+2019           272   9075217.5  9.384020e+07
+2020           155   3600000.0  2.722605e+07
+2021           180   5412738.0  6.700935e+07
+2022           198  10043046.5  7.756159e+07
+2023           272   6475771.0  7.174740e+07
+2024           280   6552539.5  5.895666e+07
+2025           271   7448606.0  7.963881e+07
+FIGURE 5
+<IPython.core.display.Markdown object>
+Eğitim örnekleminde en yüksek medyan hasılatlı yıl **2000**; Bu bulgu büyük olasılıkla seçilim yanlılığını yansıtır: eski yıllarda büyük filmlerin hasılatının kayıtlı olması, küçük filmlerin ise 0/eksik hasılat nedeniyle çıkarılması medyanı yükseltebilir. Bu, o yılın filmlerinin gerçekte daha çok kazandığı anlamına gelmez; enflasyon düzeltmesi de yapılmadı.
+              size      median          mean
+is_franchise                                
+0             5465   6900000.0  3.758897e+07
+1             1502  55251622.0  1.801654e+08
+FIGURE 6
+<IPython.core.display.Markdown object>
+Seri durumuna göre medyan USD: 0: **6,900,000**, 1: **55,251,622**.
+FIGURE 7
+<IPython.core.display.Markdown object>
+En sık dil **en**, eğitim kümesinde **4478** filmle temsil ediliyor.
+
+CELL 12
+   seri_n  seri_degil_n  shapiro_seri  shapiro_diger      levene_p  \
+0    1502          5465  1.634982e-23   5.099390e-36  5.896740e-14   
+
+         welch_p      fark    GA_alt    GA_ust  Hedges_g  
+0  2.198756e-164  2.148548  2.004706  2.292391  0.777876  
+Normallik reddedildi; ek Mann–Whitney U p: 5.8062298860449295e-157
+
+<IPython.core.display.Markdown object>
+Serilerin ortalama log hasılat farkı **2.149**, %95 GA **[2.005, 2.292]**, standartlaştırılmış etki **g=0.778**. Welch p=2.2e-164. İlişki bütçe gibi karıştırıcılar için düzeltilmemiştir.
+
+CELL 14
+Temel özellikler: ['log_budget', 'runtime', 'release_year', 'release_month', 'genres', 'original_language']
+Zengin özellikler: ['log_budget', 'runtime', 'release_year', 'release_month', 'genres', 'original_language', 'is_franchise', 'production_company_count', 'production_country_count', 'spoken_language_count', 'cast_count', 'crew_count', 'is_us_production']
+
+
+CELL 16
+                               Deney  Doğrulama log R²  Doğrulama log MAE
+0                      Vizyon öncesi          0.658380           1.232265
+1  Vizyon sonrası ekli (kullanılmaz)          0.685738           1.183356
+<IPython.core.display.Markdown object>
+Sızıntılı alanlarla iç doğrulama log R² farkı **0.027**. Oy/popülerlik eklenince Ridge ile log R² artışı küçüktür; bütçe hasılatın büyük kısmını zaten açıklıyor. Bu yorum nedensel değildir. Bu alanlar vizyon öncesi bilinemediği için yine de kullanılmaz; model final seçime dahil edilmez.
+
+CELL 18
+Temel Dummy 2.9385
+
+Temel LinearRegression 1.8514
+
+Temel Ridge 1.8512
+
+Temel RandomForest 1.8092
+
+Temel GradientBoosting 1.7786
+
+Zengin Dummy 2.9385
+
+Zengin LinearRegression 1.7509
+
+Zengin Ridge 1.7507
+
+Zengin RandomForest 1.6987
+
+Zengin GradientBoosting 1.6858
+
+     Grup             Model  CV log RMSE   Kat std
+9  Zengin  GradientBoosting     1.685755  0.041113
+8  Zengin      RandomForest     1.698700  0.045859
+7  Zengin             Ridge     1.750675  0.035979
+6  Zengin  LinearRegression     1.750885  0.035987
+4   Temel  GradientBoosting     1.778562  0.046467
+3   Temel      RandomForest     1.809241  0.049296
+2   Temel             Ridge     1.851250  0.045608
+1   Temel  LinearRegression     1.851419  0.045601
+5  Zengin             Dummy     2.938467  0.041871
+0   Temel             Dummy     2.938467  0.041871
+Grup                 Temel    Zengin  Temel - Zengin (pozitif iyileşme)
+Model                                                                  
+Dummy             2.938467  2.938467                           0.000000
+GradientBoosting  1.778562  1.685755                           0.092807
+LinearRegression  1.851419  1.750885                           0.100534
+RandomForest      1.809241  1.698700                           0.110542
+Ridge             1.851250  1.750675                           0.100575
+Seçilen: GradientBoosting CV log RMSE: 1.6664802624225161 Parametreler: {'model__subsample': 0.8, 'model__n_estimators': 120, 'model__min_samples_leaf': 30, 'model__max_depth': 4, 'model__learning_rate': 0.1}
+
+                                               params  mean_test_score  \
+0   {'model__subsample': 0.8, 'model__n_estimators...        -1.666480   
+8   {'model__subsample': 0.8, 'model__n_estimators...        -1.667126   
+4   {'model__subsample': 0.8, 'model__n_estimators...        -1.667879   
+9   {'model__subsample': 0.8, 'model__n_estimators...        -1.669374   
+6   {'model__subsample': 1.0, 'model__n_estimators...        -1.669573   
+16  {'model__subsample': 1.0, 'model__n_estimators...        -1.671456   
+2   {'model__subsample': 1.0, 'model__n_estimators...        -1.673200   
+18  {'model__subsample': 0.8, 'model__n_estimators...        -1.675467   
+17  {'model__subsample': 0.8, 'model__n_estimators...        -1.675952   
+5   {'model__subsample': 1.0, 'model__n_estimators...        -1.713302   
+1   {'model__subsample': 1.0, 'model__n_estimators...        -1.718622   
+11  {'model__subsample': 0.8, 'model__n_estimators...        -1.718939   
+7   {'model__subsample': 1.0, 'model__n_estimators...        -1.719556   
+19  {'model__subsample': 0.8, 'model__n_estimators...        -1.750432   
+13  {'model__subsample': 0.8, 'model__n_estimators...        -1.758580   
+3   {'model__subsample': 1.0, 'model__n_estimators...        -1.762720   
+12  {'model__subsample': 1.0, 'model__n_estimators...        -1.795671   
+15  {'model__subsample': 0.8, 'model__n_estimators...        -1.803116   
+14  {'model__subsample': 0.8, 'model__n_estimators...        -1.803313   
+10  {'model__subsample': 1.0, 'model__n_estimators...        -1.806089   
+
+    std_test_score  rank_test_score  
+0         0.038172                1  
+8         0.041963                2  
+4         0.040162                3  
+9         0.039281                4  
+6         0.038488                5  
+16        0.037133                6  
+2         0.038162                7  
+18        0.041743                8  
+17        0.041771                9  
+5         0.040010               10  
+1         0.038203               11  
+11        0.039683               12  
+7         0.041852               13  
+19        0.039959               14  
+13        0.039846               15  
+3         0.040473               16  
+12        0.041888               17  
+15        0.044050               18  
+14        0.044067               19  
+10        0.043517               20  
+<IPython.core.display.Markdown object>
+En iyi zengin model ailesi **GradientBoosting**. Aynı ailenin temel–zengin CV log RMSE farkı **0.0928**.
+
+CELL 20
+FIGURE 8
+<IPython.core.display.Markdown object>
+CV log RMSE en küçük eğitim boyutunda **1.761**, en büyük boyutta **1.669**.
+
+CELL 22
+              MAE          RMSE        R²
+Log  1.191630e+00  1.659785e+00  0.667350
+USD  3.561684e+07  9.604692e+07  0.671672
+                   R²           MAE
+Ölçek                              
+Log   0.025  0.634008  1.139141e+00
+      0.975  0.697344  1.241790e+00
+USD   0.025  0.602379  3.165204e+07
+      0.975  0.736012  3.987346e+07
+<IPython.core.display.Markdown object>
+Log ölçeğinde test R² %95 GA **[0.634, 0.697]**; MAE %95 GA **[1.139, 1.242]**.
+<IPython.core.display.Markdown object>
+USD ölçeğinde test R² %95 GA **[0.602, 0.736]**; MAE %95 GA **[31,652,038.547, 39,873,464.416]**.
+FIGURE 9
+<IPython.core.display.Markdown object>
+Testte ortalama log artık **-0.014**; pozitif değer eksik tahmine işaret eder.
+                     Özellik  RMSE artışı       Std
+0                 log_budget     1.332391  0.040791
+11                crew_count     0.096749  0.010164
+1                    runtime     0.094308  0.014714
+6               is_franchise     0.090394  0.009882
+4                     genres     0.065440  0.007014
+5          original_language     0.029347  0.005241
+2               release_year     0.028837  0.002486
+7   production_company_count     0.021575  0.003036
+8   production_country_count     0.015162  0.003724
+10                cast_count     0.013793  0.005875
+12          is_us_production     0.005613  0.002340
+9      spoken_language_count     0.001314  0.001134
+3              release_month    -0.000049  0.002698
+FIGURE 10
+<IPython.core.display.Markdown object>
+En yüksek üç önem: **log_budget, crew_count, runtime**. İlişkili özellikler önemi paylaşabilir; önem nedensel değildir.
+            id                                 original_title       budget  \
+15340  1022789                                   Inside Out 2  200000000.0   
+10321   321612                           Beauty and the Beast  160000000.0   
+8762    168259                                      Furious 7  190000000.0   
+11965   475557                                          Joker   55000000.0   
+11968   420817                                        Aladdin  183000000.0   
+5780     12445   Harry Potter and the Deathly Hallows: Part 2  125000000.0   
+13222   758891                                         你好，李焕英   59000000.0   
+1140       122  The Lord of the Rings: The Return of the King   94000000.0   
+10324   353486                 Jumanji: Welcome to the Jungle   90000000.0   
+5103     27205                                      Inception  160000000.0   
+
+            revenue  is_franchise    Tahmin USD       Alt %80       Üst %80  \
+15340  1.698864e+09             1  6.461451e+08  9.657175e+07  4.323246e+09   
+10321  1.266116e+09             0  2.558392e+08  3.823730e+07  1.711777e+09   
+8762   1.515400e+09             1  5.690627e+08  8.505115e+07  3.807501e+09   
+11965  1.078959e+09             1  1.349870e+08  2.017493e+07  9.031751e+08   
+11968  1.054304e+09             0  1.980369e+08  2.959826e+07  1.325031e+09   
+5780   1.341511e+09             1  5.383424e+08  8.045974e+07  3.601957e+09   
+13222  8.220497e+08             0  8.549769e+07  1.277834e+07  5.720504e+08   
+1140   1.118889e+09             1  4.581425e+08  6.847321e+07  3.065353e+09   
+10324  9.953391e+08             1  4.026182e+08  6.017464e+07  2.693850e+09   
+5103   8.390306e+08             0  2.544835e+08  3.803468e+07  1.702706e+09   
+
+       Mutlak hata USD                                     Olası açıklama  
+15340     1.052719e+09  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+10321     1.010277e+09  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+8762      9.463373e+08  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+11965     9.439716e+08  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+11968     8.562671e+08  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+5780      8.031689e+08  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+13222     7.365520e+08  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+1140      6.607465e+08  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+10324     5.927209e+08  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+5103      5.845471e+08  Beklenenden güçlü talep; pazarlama/dağıtım bil...  
+<IPython.core.display.Markdown object>
+Yaklaşık %80 aralığın test kapsamı **%80.2**; ortalama genişlik **346,803,354 USD**. Hata açıklamaları doğrulanmış nedenler değil, gözlenen değerlere dayalı hipotezlerdir.
+
+CELL 24
+<IPython.core.display.Markdown object>
+Eğitimde İngilizce oranı **%64.3**, ABD yapımı oranı **%57.3**. Bu oranlar temsil sınırlılıklarını değerlendirirken dikkate alınmalıdır.
+
+CELL 26
+<IPython.core.display.Markdown object>
+Sorunun yanıtı: GradientBoosting, ayrılmış testte log R²=0.667 ve dolar MAE=35,616,837 USD sağladı. Üç bulgu: (1) test dolar RMSE=96,046,916 USD; (2) zengin özelliklerin CV log RMSE kazancı=0.0928; (3) en önemli girdiler log_budget, crew_count, runtime. Hata düzeyi ve temsil sınırlılıkları nedeniyle tahmin tek başına yatırım kararı için yeterli değildir.
+Toplam analiz çalışma süresi (saniye): 135.25
+
+606

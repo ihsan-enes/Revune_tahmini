@@ -1,0 +1,20 @@
+Notebook eğitim aşaması 1/4
+Ham satır/sütun: (17080, 23)
+Notebook eğitim aşaması 2/4
+Kalan satır/sütun: (8709, 25) | Bilinen bütçeli: 8709
+Eğitim: 6967 Ayrılmış test: 1742
+Notebook eğitim aşaması 3/4
+Temel özellikler: ['log_budget', 'runtime', 'release_year', 'release_month', 'genres', 'original_language']
+Zengin özellikler: ['log_budget', 'runtime', 'release_year', 'release_month', 'genres', 'original_language', 'is_franchise', 'production_company_count', 'production_country_count', 'spoken_language_count', 'cast_count', 'crew_count', 'is_us_production']
+Notebook eğitim aşaması 4/4
+Temel Dummy 2.9385
+Temel LinearRegression 1.8514
+Temel Ridge 1.8512
+Temel RandomForest 1.8092
+Temel GradientBoosting 1.7786
+Zengin Dummy 2.9385
+Zengin LinearRegression 1.7509
+Zengin Ridge 1.7507
+Zengin RandomForest 1.6987
+Zengin GradientBoosting 1.6858
+Seçilen: GradientBoosting CV log RMSE: 1.6664802624225161 Parametreler: {'model__subsample': 0.8, 'model__n_estimators': 120, 'model__min_samples_leaf': 30, 'model__max_depth': 4, 'model__learning_rate': 0.1}

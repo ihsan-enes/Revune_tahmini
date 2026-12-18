@@ -1,0 +1,14 @@
+# API key / token file
+AP*Bilgileri.txt
+*.env
+.env
+
+# Large and non-submission files
+*.mp4
+data/years/
+movies_*.csv
+
+# Python and Jupyter leftovers
+__pycache__/
+.ipynb_checkpoints/
+.venv/

@@ -1,0 +1,6 @@
+{"time": "2026-12-18T07:31:18.557275+00:00", "kind": "connection", "endpoint": "/discover/movie", "attempt": 1}
+{"time": "2026-12-18T07:31:19.560839+00:00", "kind": "connection", "endpoint": "/discover/movie", "attempt": 2}
+{"time": "2026-12-18T07:31:21.564021+00:00", "kind": "connection", "endpoint": "/discover/movie", "attempt": 3}
+{"time": "2026-12-18T07:31:25.567581+00:00", "kind": "connection", "endpoint": "/discover/movie", "attempt": 4}
+{"time": "2026-12-18T07:31:33.569946+00:00", "kind": "connection", "endpoint": "/discover/movie", "attempt": 5}
+{"time": "2026-12-18T07:31:49.574052+00:00", "kind": "connection", "endpoint": "/discover/movie", "attempt": 6}

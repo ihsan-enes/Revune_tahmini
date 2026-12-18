@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "filters": [
+    10,
+    6,
+    3,
+    1
+  ],
+  "all_ten_dialogs": true,
+  "quiz_hidden_until_submit": true,
+  "guess_error_comparison": true,
+  "budget_grid_and_reset": true,
+  "mobile_horizontal_overflow": false,
+  "javascript_errors": [],
+  "external_requests": [],
+  "loaded_via": "file://",
+  "browser": "headless Google Chrome",
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      390,
+      844
+    ]
+  ]
+}
